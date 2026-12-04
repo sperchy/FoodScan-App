@@ -2,7 +2,6 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.parcelize)
-    alias(libs.plugins.google.services)
     alias(libs.plugins.navigation.safeargs)
     alias(libs.plugins.hilt)
     alias(libs.plugins.kotlin.kapt)
@@ -161,8 +160,6 @@ dependencies {
     kapt libs.room.compiler
 
     // Firebase
-    implementation platform(libs.firebase.bom)
-    implementation libs.firebase.analytics
 
     // Google Play In-App Reviews
     implementation libs.play.review.ktx
