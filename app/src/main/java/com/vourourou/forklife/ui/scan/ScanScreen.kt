@@ -702,6 +702,9 @@ fun ProductHeader(
                     modifier = Modifier.weight(1f, fill = false)
                 )
             }
+            product.serving_size?.takeIf { it.isNotBlank() }?.let { servingSize ->
+                Text(text = "Serving size: $servingSize", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
             Text(
                 text = stringResource(R.string.code_format, product.code),
                 style = MaterialTheme.typography.bodySmall,

@@ -14,6 +14,7 @@ data class OpenFoodFactsResponse(
 data class Product(
     val code: String,
     val product_name: String? = "",
+    val serving_size: String? = null,
     val image_front_url: String? = null,
     val image_ingredients_url: String? = null,
     val image_nutrition_url: String? = null,
